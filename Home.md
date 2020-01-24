@@ -22,3 +22,6 @@ Google Play Console lets us see what versions are running Connec (check—is thi
 
 Similar companies/competition: 
 https://es.visualead.com/qr-code-tutorials/vcard-qr-code-for-business-cards
+
+## Google Play Link
+Searched through Apple Developer Terms of Service/guide and found no rules having to do with Google Play links. I believe we are all okay!
